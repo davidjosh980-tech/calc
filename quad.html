@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quadratic calc</title>
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="quad.css">
+</head>
+<body>
+    <div class="container">
+        <div class="screen">
+           a= <input type="tel" name="a" id="a">
+           b= <input type="tel" name="a" id="b">
+           c= <input type="tel" name="a" id="c">
+           <div class="result"></div>
+        </div>
+
+        <div class="mode">
+            <button class="calc">CALC</button>
+            <button class="quad">QUAD</button>
+        </div>
+
+        <div class="btn">
+            <div class="btn1">
+                <button id="sin" class="small">sin</button>
+                <button id="cos" class="small">cos</button>
+                <button id="tan" class="small">tan</button>
+            </div>
+            <div class="btn2">
+                <button id="bracket1" class="xs">(</button>
+                <button id="bracket2" class="xs">)</button>
+                <button id="log" class="xl">log <sub>x</sub>y</button>
+            </div>
+            <div class="btn3">
+                <button id="square" class="smal">x <sup>2</sup></button>
+                <button id="abs" class="large">|x|</button>
+                <button id="sqrt" class="xl">sqrt(x)</button>
+            </div>
+            <div class="btn4">
+                <button id="sin1" class="xl">sin <sup>-1</sup></button>
+                <button id="cos1" class="xl">cos <sup>-1</sup></button>
+                <button id="tan1" class="xl">tan <sup>-1</sup></button>
+            </div>
+
+            <div class="btn9">
+                <button id="plus" class="xs">+</button>
+                <button id="minus" class="xs">-</button>
+                <button id="times" class="xs">×</button>
+            </div>
+
+            <div class="btn10">
+                <button id="divide" class="xs">÷</button>
+                <button id="power" class="larger">y<sup>x</sup></button>
+                <button id="equal" class="xs">=</button>
+            </div>
+
+            <div class="btn5">
+                <button id="one" class="no">1</button>
+                <button id="two" class="no">2</button>
+                <button id="three" class="no">3</button>
+            </div>
+            <div class="btn6">
+                <button id="four" class="no">4</button>
+                <button id="five" class="no">5</button>
+                <button id="six" class="no">6</button>
+            </div>
+            <div class="btn7">
+                <button id="seven" class="no">7</button>
+                <button id="eight" class="no">8</button>
+                <button id="nine" class="no">9</button>
+            </div>
+            <div class="btn8">
+                <button id="dot" class="nos">.</button>
+                <button id="zero" class="no">0</button>
+                <button id="cls" class="s">AC</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quad.js" defer></script>
+</body>
+</html>
