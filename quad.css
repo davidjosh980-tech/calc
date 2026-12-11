@@ -1,20 +1,45 @@
-.mode{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+/* Quadratic calculator additions.
+   This file is loaded after calculator.css on the QUAD page. */
+
+.screen {
+    min-height: 150px;
+    align-items: stretch;
+    gap: 14px;
+    color: #eaf0ff;
+    font-size: 14px;
 }
-.calc, .quad{
-    background-color: blue;
-    color: white;
-    padding: 4px 20px;
+
+.screen input {
+    width: 72px;
+    height: 40px;
+    margin: 0 8px 0 4px;
+    padding: 8px 10px;
+    border: 1px solid rgba(164, 184, 226, .2);
+    border-radius: 10px;
+    outline: none;
+    background: #091326;
+    color: #ffffff;
+    font: 600 15px 'Space Grotesk', sans-serif;
+    transition: border-color .18s ease, box-shadow .18s ease;
 }
-button:focus{
-    background: rgb(9, 20, 119);
+
+.screen input:focus {
+    border-color: #7c8cff;
+    box-shadow: 0 0 0 3px rgba(124, 140, 255, .14);
 }
-input{
-    padding: 2px 1px;
-    margin: 0;
-    width: 12px;
-    height: 8px;
+
+.result {
+    min-height: 36px;
+    padding-top: 8px;
+    color: #54dfcf;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 420px) {
+    .screen input {
+        width: 62px;
+        height: 38px;
+    }
 }

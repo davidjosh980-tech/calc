@@ -7,7 +7,7 @@ let c = document.getElementById('c');
 
 calc.addEventListener('click', () => {
     localStorage.setItem('mode', 'calc');
-    window.location.href = 'calculator.html';
+    window.location.href = 'index.html';
 });
 
 quad.addEventListener('click', () => {
